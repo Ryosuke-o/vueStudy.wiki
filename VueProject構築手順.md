@@ -16,4 +16,14 @@
 - `http://localhost:8080/`
 にアクセス
 
+### 非同期処理を追加
+- `npm install axios`
+
+### Bootstrapを導入
+- 以下コマンドを実行
+- `npm install bootstrap-vue`
+- 以下を`main.js`に追記する
+- `import 'bootstrap/dist/css/bootstrap.css' // add`
+- `import 'bootstrap-vue/dist/bootstrap-vue.css' // add`
+
 
