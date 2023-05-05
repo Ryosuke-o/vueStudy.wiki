@@ -8,3 +8,5 @@ git branch -M main
 git remote add origin https://github.com/Ryosuke-o/AccountBook.git
 git push -u origin main
 ```
+
+現時点のPW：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
